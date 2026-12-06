@@ -28,3 +28,5 @@ scikit learn (n.d.-b). 3.1. Cross-validation: Evaluating estimator performance â
 Scikit-learn (n.d.-c). 6.1. Pipelines and composite estimators. [online] scikit-learn. Available at: https://scikit-learn.org/stable/modules/compose.html [Accessed 5 Dec. 2026].
 
 Scikit-learn (n.d.-d). Sklearn Preprocessing OneHotEncoder â€” Scikit-learn 0.22 documentation. [online] Scikit-learn.org. Available at: https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html [Accessed 5 Dec. 2026].
+
+Scikit-learn (n.d. -e). 5.2. Permutation feature importance. [online] skikit-learn. Available at: https://scikit-learn.org/stable/modules/permutation_importance.html [Accessed 5 Decc. 2026]

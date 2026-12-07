@@ -11,8 +11,19 @@ How does k-nearest neighbour classification distinguish between poisonous and ed
 -Model B used the K-NN classification algorithm from Scikit-learn an 21 attributes, including odour as a feature. The model's K value and results served as the internal baseline while we investigated the effects of relying solely on visual features. We cross-validated this model to calculate the baseline K. 
 
 
--Model A used the same code, the only difference being was the removal of the odour attribute. This model formed the main experiment, it    provided evidence on whether visual features alone could produce reliable, accurate results.
+-Model A used the same code, the only difference being was the removal of the odour attribute. This model formed the main experiment, it  provided evidence on whether visual features alone could produce reliable, accurate results.
 
+Requierments:
+
+-Pandas library 
+
+-NumPy library 
+ 
+-Matplotlib library version 3.11.2 
+
+-SciKit-Learn library 
+
+- The agaricus-lepiota.data and the agaricus-lepiota.name files
 
 
 
